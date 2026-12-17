@@ -62,6 +62,15 @@ function Product() {
       date: "2026年11月13日リリース",
       href: "https://apps.apple.com/jp/app/id6832856543",
     },
+    {
+      photo: "images/jp-product-photo.jpg",
+      icon: "images/jp-product-icon.png",
+      name: ["日本史", "難関年号トレーニング"],
+      caption:
+        "入試に出る日本史の年号1,100問以上を、4択・年号入力・年代並べ替え・正誤判定でくり返し覚える。歴代内閣81代の成立年も収録。世界史版の姉妹アプリ。",
+      date: "2026年12月7日リリース",
+      href: "https://apps.apple.com/jp/app/id6827398460",
+    },
   ];
 
   // 横にスライドして見る（2026-11-15）。下の点は今見ているカード
