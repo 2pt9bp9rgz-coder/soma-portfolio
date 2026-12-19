@@ -8,6 +8,7 @@ function Nav() {
     { label: "PRODUCT", href: "#product" },
     { label: "ACTIVITY", href: "#activity" },
     { label: "VIDEO", href: "#video" },
+    { label: "FOR BUSINESS", href: "#business" },
     { label: "CONTACT", href: "#contact" },
   ];
 

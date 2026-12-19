@@ -10,6 +10,7 @@ function App() {
       <Product />
       <Activity />
       <Video />
+      <ForBusiness />
       <Contact />
       <Footer />
     </div>

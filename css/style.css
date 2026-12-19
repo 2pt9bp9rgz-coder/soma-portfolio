@@ -2324,3 +2324,132 @@ img, svg {
   .product-slider .product-card { flex: 0 0 336px; }
   .product-dots { display: none; }
 }
+
+/* FOR BUSINESS（企業の方へ）：VIDEO の「NOW ACCEPTING」の箱と同じ作りを明るい地で */
+.business {
+  padding: 6rem 8vw;
+  background: #f3f6fa;
+  color: #15263c;
+}
+
+.business-heading-sub {
+  color: rgba(21, 38, 60, 0.6);
+}
+
+.business-card {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border: 1px solid rgba(21, 38, 60, 0.12);
+  border-radius: 6px;
+  background: #fff;
+}
+
+.business-title {
+  margin-top: 0.6rem;
+  font-weight: 900;
+  font-size: clamp(1.1rem, 3.3vw, 1.45rem);
+  line-height: 1.6;
+}
+
+.business-text {
+  margin: 0.9rem auto 0;
+  max-width: 640px;
+  font-size: 0.92rem;
+  line-height: 1.9;
+  color: rgba(21, 38, 60, 0.75);
+}
+
+.business-stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.business-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 160px;
+  padding: 1rem 1.4rem;
+  border-radius: 6px;
+  background: #15263c;
+  color: #fff;
+}
+
+.business-stat-value {
+  font-family: "Anton", sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+.business-stat:nth-child(2) .business-stat-value {
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 1.15rem;
+  line-height: 2.1;
+}
+
+.business-stat-label {
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.business-offers {
+  list-style: none;
+  margin: 1.8rem auto 0;
+  padding: 0;
+  max-width: 560px;
+  text-align: left;
+}
+
+.business-offers li {
+  display: flex;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-top: 1px dashed rgba(21, 38, 60, 0.2);
+  font-size: 0.9rem;
+}
+
+.business-offer-title {
+  flex: none;
+  width: 5em;
+  font-weight: 900;
+}
+
+.business-offer-text {
+  color: rgba(21, 38, 60, 0.75);
+  line-height: 1.7;
+}
+
+.business-btn {
+  background: #15263c;
+  color: #fff;
+}
+
+.business-btn:hover {
+  background: #2a4366;
+}
+
+@media (max-width: 640px) {
+  .business {
+    padding: 4.5rem 5vw;
+  }
+  .business-card {
+    padding: 2rem 1.2rem;
+  }
+  .business-stat {
+    min-width: 0;
+    flex: 1 1 40%;
+    padding: 0.9rem 0.6rem;
+  }
+  .business-stat:nth-child(2) .business-stat-value {
+    font-size: 0.95rem;
+    white-space: nowrap;
+    line-height: 2.5;
+  }
+}
